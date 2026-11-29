@@ -1,1 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Interactive Photo Gallery</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/gallery.js"></script>
+</head>
 
+<body onload="addTabFocus()">
+  <header>
+    <h1>Interactive Photo Gallery</h1>
+  </header>
+
+  <main>
+    <div id="image">
+      Hover over or focus on an image below to display here.
+    </div>
+
+    <div class="gallery-grid">
+      <img class="preview"
+           src="images/img1.jpg"
+           alt="Futuristic neon city street glowing at night"
+           onmouseover="upDate(this)"
+           onmouseleave="unDo()"
+           onfocus="upDate(this)"
+           onblur="unDo()">
+
+      <img class="preview"
+           src="images/img2.jpg"
+           alt="Hunter standing before a towering dragon in a rocky valley"
+           onmouseover="upDate(this)"
+           onmouseleave="unDo()"
+           onfocus="upDate(this)"
+           onblur="unDo()">
+
+      <img class="preview"
+           src="images/img3.jpg"
+           alt="Giant glowing golden tree overlooking ancient ruins"
+           onmouseover="upDate(this)"
+           onmouseleave="unDo()"
+           onfocus="upDate(this)"
+           onblur="unDo()">
+
+      <img class="preview"
+           src="images/img4.jpg"
+           alt="Floating sky islands above vast green plains"
+           onmouseover="upDate(this)"
+           onmouseleave="unDo()"
+           onfocus="upDate(this)"
+           onblur="unDo()">
+
+      <img class="preview"
+           src="images/img5.jpg"
+           alt="Fortified wooden survival camp inside a misty forest"
+           onmouseover="upDate(this)"
+           onmouseleave="unDo()"
+           onfocus="upDate(this)"
+           onblur="unDo()">
+
+      <img class="preview"
+           src="images/img6.jpg"
+           alt="Mechanical workshop filled with rotating wooden gears"
+           onmouseover="upDate(this)"
+           onmouseleave="unDo()"
+           onfocus="upDate(this)"
+           onblur="unDo()">
+    </div>
+  </main>
+
+  <footer>
+    <p>Final Project - Interactivity with JavaScript</p>
+  </footer>
+</body>
+</html>
